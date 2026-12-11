@@ -7,3 +7,4 @@ o	Agile/Scrum/Kanban methodologies
 o	SDLC/STLC process
 o	Waterfall model
 o	Playwright Automation
+Test Git
