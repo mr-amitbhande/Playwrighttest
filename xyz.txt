@@ -1,0 +1,9 @@
+•	Years of experience: 9 years
+•	Industry exposure: Media & Entertainment | Banking | ERP | Supply chain & Management | CRM 
+•	Core competencies: 
+o	Manual Testing, Salesforce Testing, Black Box Testing
+o	Functional, Regression, SIT, UAT, REST API Testing, DB testing
+o	Agile/Scrum/Kanban methodologies
+o	SDLC/STLC process
+o	Waterfall model
+o	Playwright Automation
